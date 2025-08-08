@@ -4,19 +4,37 @@
   "main": "index.ts",
   "scripts": {
     "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web"
+    "android": "expo run:android",
+    "ios": "expo run:ios"
   },
   "dependencies": {
-    "expo": "~53.0.20",
+    "@hookform/resolvers": "^5.0.1",
+    "@react-navigation/native": "^7.1.6",
+    "@react-navigation/stack": "^7.2.10",
+    "clsx": "^2.1.1",
+    "expo": "^53.0.20",
     "expo-status-bar": "~2.2.3",
+    "nativewind": "^4.1.23",
     "react": "19.0.0",
-    "react-native": "0.79.5"
+    "react-hook-form": "^7.55.0",
+    "react-native": "0.79.5",
+    "react-native-edge-to-edge": "^1.6.0",
+    "react-native-gesture-handler": "~2.20.2",
+    "react-native-reanimated": "~3.17.4",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-screens": "~4.4.0",
+    "yup": "^1.6.1"
   },
   "devDependencies": {
+    "@arthurrios/biome-config": "^1.0.7",
     "@babel/core": "^7.25.2",
+    "@babel/runtime": "^7.27.0",
+    "@biomejs/biome": "^2.1.4",
     "@types/react": "~19.0.10",
+    "babel-plugin-module-resolver": "^5.0.2",
+    "eslint": "^8.57.1",
+    "prettier-plugin-tailwindcss": "^0.5.11",
+    "tailwindcss": "^3.4.17",
     "typescript": "~5.8.3"
   },
   "private": true
