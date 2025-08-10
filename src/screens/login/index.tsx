@@ -1,9 +1,8 @@
-import { useNavigation } from '@react-navigation/native'
 import { DismissKeyboardView } from '@/components/DimissKeyboard'
 import { LoginForm } from './login-form'
 import { View } from 'react-native'
-import type { StackNavigationProp } from '@react-navigation/stack'
 import { AuthHeader } from '@/components/AuthHeader'
+import { useAuthContext } from '@/context/auth.context'
 
 export type PublicStackParamsList = {
     Login: undefined
@@ -11,8 +10,8 @@ export type PublicStackParamsList = {
 }
 
 export const Login = () => {
-    const navigation = useNavigation<StackNavigationProp<PublicStackParamsList>>()
-
+    const { user } = useAuthContext()
+    
     return (
         <DismissKeyboardView>
             <View className="flex-1 w-[82%] self-center">
